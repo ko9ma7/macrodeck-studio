@@ -9086,6 +9086,20 @@
       "Utilities": 0.0231764346287916,
       "Materials": 0.019365120180623228,
       "Real Estate": 0.01757063240904527
+    },
+    {
+      "date": "2026-12-04",
+      "Information Technology": 0.31467632550332625,
+      "Financials": 0.12613447561903884,
+      "Communication Services": 0.1087327141871421,
+      "Consumer Discretionary": 0.10810421776752427,
+      "Health Care": 0.10364380237416894,
+      "Industrials": 0.08814869087669848,
+      "Consumer Staples": 0.05944957420597565,
+      "Energy": 0.030042943545124826,
+      "Utilities": 0.023337254500875343,
+      "Materials": 0.019751346204108327,
+      "Real Estate": 0.01797865521601694
     }
   ],
   "sectors": [
@@ -9135,5 +9149,5 @@
     }
   ],
   "source": "원본/파생 캐시 + MacroDeck 가격 기반 연장 근사",
-  "updatedAt": "2026-12-04T11:05:51.180677+00:00"
+  "updatedAt": "2026-12-05T03:40:24.686739+00:00"
 }
