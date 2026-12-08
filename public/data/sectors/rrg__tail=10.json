@@ -8,13 +8,6 @@
       "name": "기술",
       "tail": [
         {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 102.9426572539759,
-          "rsMomentum": 101.07692706391038,
-          "quadrant": "leading"
-        },
-        {
           "week": "2026-41",
           "date": "2026-10-09",
           "rsRatio": 101.81796576984722,
@@ -76,28 +69,28 @@
           "rsRatio": 98.44596986685853,
           "rsMomentum": 100.47299341119182,
           "quadrant": "improving"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 98.4402636112993,
+          "rsMomentum": 99.79000082028436,
+          "quadrant": "lagging"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 98.44596986685853,
-        "rsMomentum": 100.47299341119182,
-        "quadrant": "improving"
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 98.4402636112993,
+        "rsMomentum": 99.79000082028436,
+        "quadrant": "lagging"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLV",
       "name": "헬스케어",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 99.25099143379936,
-          "rsMomentum": 98.72854354912755,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -160,28 +153,28 @@
           "rsRatio": 101.55367437584765,
           "rsMomentum": 99.80483052667329,
           "quadrant": "weakening"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.49747143862433,
+          "rsMomentum": 99.96998095419366,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.55367437584765,
-        "rsMomentum": 99.80483052667329,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.49747143862433,
+        "rsMomentum": 99.96998095419366,
         "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLF",
       "name": "금융",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 96.73482348165393,
-          "rsMomentum": 98.51174709748751,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -244,28 +237,28 @@
           "rsRatio": 101.18245517441974,
           "rsMomentum": 99.07863485369784,
           "quadrant": "weakening"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.25501696485973,
+          "rsMomentum": 100.25450151116648,
+          "quadrant": "leading"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.18245517441974,
-        "rsMomentum": 99.07863485369784,
-        "quadrant": "weakening"
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.25501696485973,
+        "rsMomentum": 100.25450151116648,
+        "quadrant": "leading"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLE",
       "name": "에너지",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 100.70508134512238,
-          "rsMomentum": 100.23222989889291,
-          "quadrant": "leading"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -328,28 +321,28 @@
           "rsRatio": 100.32470793934984,
           "rsMomentum": 100.48832317147131,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 100.33869149673008,
+          "rsMomentum": 100.00551330246826,
+          "quadrant": "leading"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 100.32470793934984,
-        "rsMomentum": 100.48832317147131,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 100.33869149673008,
+        "rsMomentum": 100.00551330246826,
         "quadrant": "leading"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLY",
       "name": "자유소비재",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 97.82641230196641,
-          "rsMomentum": 100.2470608455381,
-          "quadrant": "improving"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -412,28 +405,28 @@
           "rsRatio": 101.93535285601494,
           "rsMomentum": 99.59671806291956,
           "quadrant": "weakening"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.4272430186484,
+          "rsMomentum": 98.69050309914718,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.93535285601494,
-        "rsMomentum": 99.59671806291956,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.4272430186484,
+        "rsMomentum": 98.69050309914718,
         "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLP",
       "name": "필수소비재",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 97.34609765830325,
-          "rsMomentum": 99.20669639081798,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -496,28 +489,28 @@
           "rsRatio": 101.61572697296837,
           "rsMomentum": 99.53918379942397,
           "quadrant": "weakening"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.5080315752254,
+          "rsMomentum": 99.86281216937579,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.61572697296837,
-        "rsMomentum": 99.53918379942397,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.5080315752254,
+        "rsMomentum": 99.86281216937579,
         "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLI",
       "name": "산업재",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 98.15468507321927,
-          "rsMomentum": 100.75295580895299,
-          "quadrant": "improving"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -580,28 +573,28 @@
           "rsRatio": 103.05807561707442,
           "rsMomentum": 102.57612128249005,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 102.05356431247849,
+          "rsMomentum": 98.81174909627629,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 103.05807561707442,
-        "rsMomentum": 102.57612128249005,
-        "quadrant": "leading"
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 102.05356431247849,
+        "rsMomentum": 98.81174909627629,
+        "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLB",
       "name": "소재",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 97.27427163621542,
-          "rsMomentum": 99.3586168654263,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -664,28 +657,28 @@
           "rsRatio": 101.9392064029531,
           "rsMomentum": 100.29791408354123,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.53041561005917,
+          "rsMomentum": 99.35888907169563,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.9392064029531,
-        "rsMomentum": 100.29791408354123,
-        "quadrant": "leading"
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.53041561005917,
+        "rsMomentum": 99.35888907169563,
+        "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLC",
       "name": "커뮤니케이션",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 98.19452370061722,
-          "rsMomentum": 98.19767704193367,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -748,28 +741,28 @@
           "rsRatio": 101.45379352485062,
           "rsMomentum": 100.18151749120504,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 102.19432499396241,
+          "rsMomentum": 101.01522480544894,
+          "quadrant": "leading"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.45379352485062,
-        "rsMomentum": 100.18151749120504,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 102.19432499396241,
+        "rsMomentum": 101.01522480544894,
         "quadrant": "leading"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLRE",
       "name": "부동산",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 97.51339654700105,
-          "rsMomentum": 99.67238353378016,
-          "quadrant": "lagging"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -832,28 +825,28 @@
           "rsRatio": 101.73679471461753,
           "rsMomentum": 100.03575097542722,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.6354868427089,
+          "rsMomentum": 100.03578893999376,
+          "quadrant": "leading"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.73679471461753,
-        "rsMomentum": 100.03575097542722,
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.6354868427089,
+        "rsMomentum": 100.03578893999376,
         "quadrant": "leading"
       },
-      "weeks": 274
+      "weeks": 275
     },
     {
       "symbol": "XLU",
       "name": "유틸리티",
       "tail": [
-        {
-          "week": "2026-40",
-          "date": "2026-10-02",
-          "rsRatio": 98.07977387287164,
-          "rsMomentum": 101.20887765595987,
-          "quadrant": "improving"
-        },
         {
           "week": "2026-41",
           "date": "2026-10-09",
@@ -916,18 +909,25 @@
           "rsRatio": 101.76219158756095,
           "rsMomentum": 100.37664177568779,
           "quadrant": "leading"
+        },
+        {
+          "week": "2026-50",
+          "date": "2026-12-07",
+          "rsRatio": 101.60122159329583,
+          "rsMomentum": 99.88990657307653,
+          "quadrant": "weakening"
         }
       ],
       "current": {
-        "week": "2026-49",
-        "date": "2026-12-04",
-        "rsRatio": 101.76219158756095,
-        "rsMomentum": 100.37664177568779,
-        "quadrant": "leading"
+        "week": "2026-50",
+        "date": "2026-12-07",
+        "rsRatio": 101.60122159329583,
+        "rsMomentum": 99.88990657307653,
+        "quadrant": "weakening"
       },
-      "weeks": 274
+      "weeks": 275
     }
   ],
   "source": "MacroDeck derived · sector ETF vs S&P 500",
-  "updatedAt": "2026-12-07T03:34:11.041746+00:00"
+  "updatedAt": "2026-12-08T07:44:58.179049+00:00"
 }
