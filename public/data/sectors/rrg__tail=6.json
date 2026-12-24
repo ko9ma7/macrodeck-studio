@@ -44,18 +44,18 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 99.68962571686586,
-          "rsMomentum": 100.09362512852584,
-          "quadrant": "improving"
+          "date": "2026-12-23",
+          "rsRatio": 99.40018703666034,
+          "rsMomentum": 99.5246793122901,
+          "quadrant": "lagging"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 99.68962571686586,
-        "rsMomentum": 100.09362512852584,
-        "quadrant": "improving"
+        "date": "2026-12-23",
+        "rsRatio": 99.40018703666034,
+        "rsMomentum": 99.5246793122901,
+        "quadrant": "lagging"
       },
       "weeks": 277
     },
@@ -66,51 +66,51 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 102.31917068677842,
-          "rsMomentum": 100.65720634010054,
+          "rsRatio": 102.31917061555754,
+          "rsMomentum": 100.65720549643144,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 101.68879610842971,
-          "rsMomentum": 98.7680475775761,
+          "rsRatio": 101.6887960842142,
+          "rsMomentum": 98.76804813584234,
           "quadrant": "weakening"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.55367410579846,
-          "rsMomentum": 99.8048314948711,
+          "rsRatio": 101.55367408453509,
+          "rsMomentum": 99.80483114974473,
           "quadrant": "weakening"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 101.33783530493503,
-          "rsMomentum": 99.43170477638556,
+          "rsRatio": 101.3378352821911,
+          "rsMomentum": 99.43170531172646,
           "quadrant": "weakening"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 100.45017413813824,
-          "rsMomentum": 97.41564970166742,
+          "rsRatio": 100.45017420564108,
+          "rsMomentum": 97.41564930286764,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.27286960009828,
-          "rsMomentum": 99.4886192759052,
+          "date": "2026-12-23",
+          "rsRatio": 100.38256007208655,
+          "rsMomentum": 99.75467484820474,
           "quadrant": "weakening"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.27286960009828,
-        "rsMomentum": 99.4886192759052,
+        "date": "2026-12-23",
+        "rsRatio": 100.38256007208655,
+        "rsMomentum": 99.75467484820474,
         "quadrant": "weakening"
       },
       "weeks": 277
@@ -122,52 +122,52 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 102.19571874197212,
-          "rsMomentum": 100.86513256918072,
+          "rsRatio": 102.19571852706183,
+          "rsMomentum": 100.86513266716558,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 101.67887335980562,
-          "rsMomentum": 99.25277445249475,
+          "rsRatio": 101.67887319172559,
+          "rsMomentum": 99.25277461476472,
           "quadrant": "weakening"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.18245467191927,
-          "rsMomentum": 99.07863512048377,
+          "rsRatio": 101.18245452187271,
+          "rsMomentum": 99.07863531243811,
           "quadrant": "weakening"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 100.9145699568559,
-          "rsMomentum": 99.48273160430293,
+          "rsRatio": 100.91456981512357,
+          "rsMomentum": 99.48273171084159,
           "quadrant": "weakening"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
           "rsRatio": 100.24715600556087,
-          "rsMomentum": 98.64718997051092,
+          "rsMomentum": 98.6471906286635,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.12575252016386,
-          "rsMomentum": 99.73602925062993,
-          "quadrant": "weakening"
+          "date": "2026-12-23",
+          "rsRatio": 100.30248884183122,
+          "rsMomentum": 100.11160081499428,
+          "quadrant": "leading"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.12575252016386,
-        "rsMomentum": 99.73602925062993,
-        "quadrant": "weakening"
+        "date": "2026-12-23",
+        "rsRatio": 100.30248884183122,
+        "rsMomentum": 100.11160081499428,
+        "quadrant": "leading"
       },
       "weeks": 277
     },
@@ -178,51 +178,51 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 100.94606337123457,
-          "rsMomentum": 100.37514509935983,
+          "rsRatio": 100.9460634819691,
+          "rsMomentum": 100.37514515629614,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 99.85034080130691,
-          "rsMomentum": 98.81944204328443,
+          "rsRatio": 99.85034094600914,
+          "rsMomentum": 98.81944186049833,
           "quadrant": "lagging"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 100.32470818819098,
-          "rsMomentum": 100.48832395175515,
+          "rsRatio": 100.32470819906071,
+          "rsMomentum": 100.48832383505385,
           "quadrant": "leading"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 99.19058004597305,
-          "rsMomentum": 98.89046512138096,
+          "rsRatio": 99.19058023137217,
+          "rsMomentum": 98.89046509548601,
           "quadrant": "lagging"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 98.90174290030414,
-          "rsMomentum": 99.68402886696728,
+          "rsRatio": 98.90174308984388,
+          "rsMomentum": 99.68402884115625,
           "quadrant": "lagging"
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 99.1850963129565,
-          "rsMomentum": 100.28138578486372,
+          "date": "2026-12-23",
+          "rsRatio": 99.52946058322625,
+          "rsMomentum": 100.63378477931207,
           "quadrant": "improving"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 99.1850963129565,
-        "rsMomentum": 100.28138578486372,
+        "date": "2026-12-23",
+        "rsRatio": 99.52946058322625,
+        "rsMomentum": 100.63378477931207,
         "quadrant": "improving"
       },
       "weeks": 277
@@ -268,17 +268,17 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.80783335309526,
-          "rsMomentum": 99.04600365259233,
+          "date": "2026-12-23",
+          "rsRatio": 100.87554595897336,
+          "rsMomentum": 99.26641449564227,
           "quadrant": "weakening"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.80783335309526,
-        "rsMomentum": 99.04600365259233,
+        "date": "2026-12-23",
+        "rsRatio": 100.87554595897336,
+        "rsMomentum": 99.26641449564227,
         "quadrant": "weakening"
       },
       "weeks": 277
@@ -324,17 +324,17 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.21959181236373,
-          "rsMomentum": 98.98211195400124,
+          "date": "2026-12-23",
+          "rsRatio": 100.36332115931134,
+          "rsMomentum": 99.2923375631566,
           "quadrant": "weakening"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.21959181236373,
-        "rsMomentum": 98.98211195400124,
+        "date": "2026-12-23",
+        "rsRatio": 100.36332115931134,
+        "rsMomentum": 99.2923375631566,
         "quadrant": "weakening"
       },
       "weeks": 277
@@ -380,18 +380,18 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.98517587695784,
-          "rsMomentum": 99.9431464713369,
-          "quadrant": "weakening"
+          "date": "2026-12-23",
+          "rsRatio": 101.30204941448042,
+          "rsMomentum": 100.51132508092876,
+          "quadrant": "leading"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.98517587695784,
-        "rsMomentum": 99.9431464713369,
-        "quadrant": "weakening"
+        "date": "2026-12-23",
+        "rsRatio": 101.30204941448042,
+        "rsMomentum": 100.51132508092876,
+        "quadrant": "leading"
       },
       "weeks": 277
     },
@@ -436,18 +436,18 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 99.59702962450281,
-          "rsMomentum": 99.86157114160508,
-          "quadrant": "lagging"
+          "date": "2026-12-23",
+          "rsRatio": 99.74611538372854,
+          "rsMomentum": 100.11918917493651,
+          "quadrant": "improving"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 99.59702962450281,
-        "rsMomentum": 99.86157114160508,
-        "quadrant": "lagging"
+        "date": "2026-12-23",
+        "rsRatio": 99.74611538372854,
+        "rsMomentum": 100.11918917493651,
+        "quadrant": "improving"
       },
       "weeks": 277
     },
@@ -458,51 +458,51 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 100.60847749911565,
-          "rsMomentum": 100.30480536375235,
+          "rsRatio": 100.60847777489695,
+          "rsMomentum": 100.30480531629763,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 101.31358499768837,
-          "rsMomentum": 100.69492780788,
+          "rsRatio": 101.31358529845946,
+          "rsMomentum": 100.69492770225727,
           "quadrant": "leading"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.45379259020316,
-          "rsMomentum": 100.18151558224997,
+          "rsRatio": 101.45379287775917,
+          "rsMomentum": 100.1815155545409,
           "quadrant": "leading"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 102.90595710304453,
-          "rsMomentum": 102.06284659171348,
+          "rsRatio": 102.90595729198424,
+          "rsMomentum": 102.06284634026478,
           "quadrant": "leading"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 102.23586255672777,
-          "rsMomentum": 99.59446076308113,
+          "rsRatio": 102.23586268805919,
+          "rsMomentum": 99.59446081230344,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 102.03262413105739,
-          "rsMomentum": 100.05499190473063,
+          "date": "2026-12-22",
+          "rsRatio": 102.27120751631621,
+          "rsMomentum": 100.5207876871861,
           "quadrant": "leading"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 102.03262413105739,
-        "rsMomentum": 100.05499190473063,
+        "date": "2026-12-22",
+        "rsRatio": 102.27120751631621,
+        "rsMomentum": 100.5207876871861,
         "quadrant": "leading"
       },
       "weeks": 277
@@ -548,17 +548,17 @@
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.96648213689048,
-          "rsMomentum": 99.37449375681497,
+          "date": "2026-12-22",
+          "rsRatio": 101.18589295197437,
+          "rsMomentum": 99.93191578597234,
           "quadrant": "weakening"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.96648213689048,
-        "rsMomentum": 99.37449375681497,
+        "date": "2026-12-22",
+        "rsRatio": 101.18589295197437,
+        "rsMomentum": 99.93191578597234,
         "quadrant": "weakening"
       },
       "weeks": 277
@@ -570,56 +570,56 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 102.77441430063256,
-          "rsMomentum": 102.4585963961971,
+          "rsRatio": 102.77441436334992,
+          "rsMomentum": 102.45859651651615,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 101.7163687372836,
-          "rsMomentum": 98.35782803010858,
+          "rsRatio": 101.71636872674175,
+          "rsMomentum": 98.35782814080804,
           "quadrant": "weakening"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.76219162780981,
-          "rsMomentum": 100.37664154283107,
+          "rsRatio": 101.76219163635614,
+          "rsMomentum": 100.3766415172752,
           "quadrant": "leading"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 101.02433992747741,
-          "rsMomentum": 98.57812169641225,
+          "rsRatio": 101.0243399839696,
+          "rsMomentum": 98.57812203298344,
           "quadrant": "weakening"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 100.80025027465022,
-          "rsMomentum": 99.55483791493626,
+          "rsRatio": 100.80025022493122,
+          "rsMomentum": 99.55483756048818,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
-          "date": "2026-12-21",
-          "rsRatio": 100.64537106486677,
-          "rsMomentum": 99.61812320409182,
+          "date": "2026-12-23",
+          "rsRatio": 100.79855233598298,
+          "rsMomentum": 99.95285574075885,
           "quadrant": "weakening"
         }
       ],
       "current": {
         "week": "2026-52",
-        "date": "2026-12-21",
-        "rsRatio": 100.64537106486677,
-        "rsMomentum": 99.61812320409182,
+        "date": "2026-12-23",
+        "rsRatio": 100.79855233598298,
+        "rsMomentum": 99.95285574075885,
         "quadrant": "weakening"
       },
       "weeks": 277
     }
   ],
   "source": "MacroDeck derived · sector ETF vs S&P 500",
-  "updatedAt": "2026-12-23T02:31:22.696764+00:00"
+  "updatedAt": "2026-12-24T02:42:50.354755+00:00"
 }
