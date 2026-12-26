@@ -234,43 +234,43 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 102.48248989376312,
-          "rsMomentum": 101.34748854717486,
+          "rsRatio": 102.4824900099217,
+          "rsMomentum": 101.34748859011512,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 102.2990237365242,
-          "rsMomentum": 100.34885403476032,
+          "rsRatio": 102.29902381786168,
+          "rsMomentum": 100.34885404595828,
           "quadrant": "leading"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.93535283955073,
-          "rsMomentum": 99.59671771423444,
+          "rsRatio": 101.93535288746716,
+          "rsMomentum": 99.59671770055553,
           "quadrant": "weakening"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 101.5070411696377,
-          "rsMomentum": 98.95232681685624,
+          "rsRatio": 101.50704119040371,
+          "rsMomentum": 98.95232677669537,
           "quadrant": "weakening"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 101.06850796458362,
-          "rsMomentum": 98.65710888416544,
+          "rsRatio": 101.06850795681756,
+          "rsMomentum": 98.65710883396606,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
           "date": "2026-12-24",
           "rsRatio": 100.8365018188732,
-          "rsMomentum": 99.13831701896596,
+          "rsMomentum": 99.13831773285918,
           "quadrant": "weakening"
         }
       ],
@@ -278,7 +278,7 @@
         "week": "2026-52",
         "date": "2026-12-24",
         "rsRatio": 100.8365018188732,
-        "rsMomentum": 99.13831701896596,
+        "rsMomentum": 99.13831773285918,
         "quadrant": "weakening"
       },
       "weeks": 277
@@ -458,43 +458,43 @@
         {
           "week": "2026-47",
           "date": "2026-11-20",
-          "rsRatio": 100.60847749911565,
-          "rsMomentum": 100.30480536375235,
+          "rsRatio": 100.60847777489695,
+          "rsMomentum": 100.30480531629763,
           "quadrant": "leading"
         },
         {
           "week": "2026-48",
           "date": "2026-11-27",
-          "rsRatio": 101.31358499768837,
-          "rsMomentum": 100.69492780788,
+          "rsRatio": 101.31358529845946,
+          "rsMomentum": 100.69492770225727,
           "quadrant": "leading"
         },
         {
           "week": "2026-49",
           "date": "2026-12-04",
-          "rsRatio": 101.45379259020316,
-          "rsMomentum": 100.18151558224997,
+          "rsRatio": 101.45379287775917,
+          "rsMomentum": 100.1815155545409,
           "quadrant": "leading"
         },
         {
           "week": "2026-50",
           "date": "2026-12-11",
-          "rsRatio": 102.90595710304453,
-          "rsMomentum": 102.06284659171348,
+          "rsRatio": 102.90595729198424,
+          "rsMomentum": 102.06284634026478,
           "quadrant": "leading"
         },
         {
           "week": "2026-51",
           "date": "2026-12-18",
-          "rsRatio": 102.23586255672777,
-          "rsMomentum": 99.59446076308113,
+          "rsRatio": 102.23586268805919,
+          "rsMomentum": 99.59446081230344,
           "quadrant": "weakening"
         },
         {
           "week": "2026-52",
           "date": "2026-12-24",
           "rsRatio": 102.27232353950559,
-          "rsMomentum": 100.52305049265067,
+          "rsMomentum": 100.5230502912166,
           "quadrant": "leading"
         }
       ],
@@ -502,7 +502,7 @@
         "week": "2026-52",
         "date": "2026-12-24",
         "rsRatio": 102.27232353950559,
-        "rsMomentum": 100.52305049265067,
+        "rsMomentum": 100.5230502912166,
         "quadrant": "leading"
       },
       "weeks": 277
@@ -621,5 +621,5 @@
     }
   ],
   "source": "MacroDeck derived · sector ETF vs S&P 500",
-  "updatedAt": "2026-12-25T02:38:24.466118+00:00"
+  "updatedAt": "2026-12-26T02:23:17.845972+00:00"
 }
