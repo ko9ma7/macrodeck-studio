@@ -8099,8 +8099,8 @@
     },
     {
       "date": "2026-12-31",
-      "close": 24493.16796875,
-      "drawdown": -0.11255959553585804
+      "close": 24493.169921875,
+      "drawdown": -0.1125595247699187
     }
   ],
   "episodes": [
@@ -8491,6 +8491,6 @@
     }
   ],
   "max_drawdown": -0.7793238628593402,
-  "updatedAt": "2027-01-01T02:49:09.099102+00:00",
+  "updatedAt": "2027-01-02T02:43:57.024049+00:00",
   "source": "MacroDeck derived from local daily history"
 }
